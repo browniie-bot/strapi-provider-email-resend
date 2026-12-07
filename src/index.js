@@ -37,7 +37,7 @@ module.exports = {
           ...rest,
         };
 
-        return resend.sendEmail(data);
+        return resend.emails.send(data);
       },
     };
   },
